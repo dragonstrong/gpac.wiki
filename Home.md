@@ -21,4 +21,9 @@
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/2cf74156aeb7441790d300d14d47c093.png?x-oss-process=image/watermark,type_ZHJvaWRzYW5zZmFsbGJhY2s,shadow_50,text_Q1NETiBAZHJhZ29uc3Ryb25n,size_20,color_FFFFFF,t_70,g_se,x_16)
 
+## 5. 根据url下载分片
+
+`gf_dash_download_resource`函数 
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/52e834b784484e19a7796b9bf5ba49b5.png?x-oss-process=image/watermark,type_ZHJvaWRzYW5zZmFsbGJhY2s,shadow_50,text_Q1NETiBAZHJhZ29uc3Ryb25n,size_20,color_FFFFFF,t_70,g_se,x_16)
 
