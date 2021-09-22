@@ -14,4 +14,5 @@
 
 ## 3. 可能与dash协议码率选择、srd描述符有关
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/bfeb7a13acd5458bae775a57052c77c5.png?x-oss-process=image/watermark,type_ZHJvaWRzYW5zZmFsbGJhY2s,shadow_50,text_Q1NETiBAZHJhZ29uc3Ryb25n,size_20,color_FFFFFF,t_70,g_se,x_16)
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/507a0a5b8a6247d1bb780512f26dcd22.png?x-oss-process=image/watermark,type_ZHJvaWRzYW5zZmFsbGJhY2s,shadow_50,text_Q1NETiBAZHJhZ29uc3Ryb25n,size_20,color_FFFFFF,t_70,g_se,x_16)
