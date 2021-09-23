@@ -6,7 +6,7 @@
 
 
 
-## 1. 定义了GF_MPD_AdaptationSet、GF_MPD_Representation、GF_MPD_SegmentList等结构体,分别对应mpd文件中的AdaptationSet、Representation、SegmentList
+## 1. 定义了GF_MPD_AdaptationSet、GF_MPD_Representation、GF_MPD_SegmentList等结构体, 分别对应mpd文件中的AdaptationSet、Representation、SegmentList
 
 `/gpac_public/include/gpac/mpd.h`
 
