@@ -32,6 +32,8 @@
 
 **参照main_menu.xml和strings.xml**
 
+ ` /gpac_public/applications/osmo4_android_studio/app/src/main/res/menu/main_menu.xml`
+
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/374aee5a2efb47feb6843b06ee13b57b.png?x-oss-process=image/watermark,type_ZHJvaWRzYW5zZmFsbGJhY2s,shadow_50,text_Q1NETiBAZHJhZ29uc3Ryb25n,size_20,color_FFFFFF,t_70,g_se,x_16)
 
 ## 7. 菜单触发事件
