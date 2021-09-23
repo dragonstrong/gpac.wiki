@@ -10,6 +10,9 @@
 
 ## 2. 定义了GF_MPD_AdaptationSet、GF_MPD_Representation、GF_MPD_SegmentList等结构体,分别对应mpd文件中的AdaptationSet、Representation、SegmentList
 
+`/gpac_public/include/gpac/mpd.h`
+
+
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/2fddb8e91e584f58a32499fbdf728c47.png?x-oss-process=image/watermark,type_ZHJvaWRzYW5zZmFsbGJhY2s,shadow_50,text_Q1NETiBAZHJhZ29uc3Ryb25n,size_20,color_FFFFFF,t_70,g_se,x_16)
 
 ## 3. 可能与dash协议码率选择、srd描述符有关
