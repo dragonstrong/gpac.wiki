@@ -39,3 +39,9 @@
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/8d4e78480b6d4761be7e6ae3bb60ade3.png?x-oss-process=image/watermark,type_ZHJvaWRzYW5zZmFsbGJhY2s,shadow_50,text_Q1NETiBAZHJhZ29uc3Ryb25n,size_20,color_FFFFFF,t_70,g_se,x_16)
 
 
+# 修改GUI注意事项
+
+**keyboard一定要保留，它就是面板，否则程序会闪退**
+
+![在这里插入图片描述](https://img-blog.csdnimg.cn/2f2f84e4a1714c889ffd41a58c50ab82.png)
+
