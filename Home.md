@@ -45,3 +45,4 @@
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/2f2f84e4a1714c889ffd41a58c50ab82.png)
 
+最简GUI链接：[https://github.com/dragonstrong/gpac/tree/master/simple_gui](https://github.com/dragonstrong/gpac/tree/master/simple_gui)
