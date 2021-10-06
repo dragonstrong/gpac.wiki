@@ -53,3 +53,8 @@
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/2f2f84e4a1714c889ffd41a58c50ab82.png)
 
 最简GUI链接：[https://github.com/dragonstrong/gpac/tree/master/simple_gui](https://github.com/dragonstrong/gpac/tree/master/simple_gui)
+
+
+# 增加socket发送功能
+
+将(yaw,pitch,roll)角度从客户端发送到服务器：
